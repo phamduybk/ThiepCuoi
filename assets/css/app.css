@@ -723,3 +723,13 @@ html[lang="zh"] body.pub { font-family: "PingFang SC", "Hiragino Sans GB", "Micr
 /* Ghi chú "các lời mời cách nhau bằng dấu ;" (02/12/2026) */
 .semi-tip { margin: 4px 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent, #b33); background: color-mix(in srgb, var(--accent, #b33) 7%, transparent); border-radius: 6px; line-height: 1.5; }
 .semi-tip code { white-space: normal; word-break: break-word; }
+
+/* Nhà trai / Nhà gái (02/12/2026) */
+.side-panel .side-how { margin: 6px 0 12px; padding-left: 18px; }
+.side-links { display: grid; gap: 8px; margin-bottom: 14px; }
+.side-link-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.side-link-row input { flex: 1 1 220px; min-width: 0; }
+.side-evs { border: 1px solid var(--line, #ddd); border-radius: 10px; padding: 10px 12px; }
+.side-ev { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; padding-bottom: 10px; border-bottom: 1px dashed var(--line, #ddd); }
+.side-ev:last-of-type { border-bottom: 0; }
+.side-more { margin-top: 12px; }
