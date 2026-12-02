@@ -277,4 +277,7 @@ return array(
 	'(trống = tự động; bìa vẫn ghi đủ tên)' => '(blank = automatic; the envelope still shows the full name)',
 	'Ẩn tên khách trong thiệp — chỉ ghi xưng hô (vd “Anh”); bìa vẫn “Kính gửi Anh Hùng”. Từng khách sửa riêng ở ô “Tên trong thiệp”.' => 'Hide guest names inside the card — show only the salutation (e.g. “Mr.”); the envelope still shows the full name. Override per guest in “Name inside the card”.',
 	'Nhiều người trên 1 dòng: cách nhau bằng dấu ; — vd “Cô Nhung; Chú Cường; Anh Dũng; Anh Nam” → mỗi người 1 link thiệp. Dán kiểu này vào bảng nhanh cũng tự tách.' => 'Several people on one line: separate them with ; — e.g. “Aunt Nhung; Uncle Cuong; Dung; Nam” → one card link each. Pasting this into the quick table splits it too.',
+	'Mời nhiều người một lúc: gõ các lời mời cách nhau bằng dấu ; — mỗi người tự thành 1 thiệp, 1 link riêng.' => 'Invite several people at once: separate them with ; — each becomes its own card with its own link.',
+	'Ví dụ:' => 'Example:',
+	'Anh Duy và người thương; Anh Tiến đẹp trai; Em gái mưa; Anh Tuấn và các cháu' => 'Duy and partner; Tien; Lan; Tuan and the kids',
 );

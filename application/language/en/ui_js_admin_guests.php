@@ -31,4 +31,5 @@ return array(
 	'Lan'                         => 'Anna',
 	'Xưng hô này bị trùng.'       => 'This salutation is a duplicate.',
 	'Xưng hô "{s}" bị trùng — mỗi xưng hô chỉ một dòng.' => 'Salutation "{s}" is duplicated — one row per salutation.',
+	'Sẽ tạo {n} thiệp mời, mỗi người 1 link riêng:' => 'Will create {n} invitation cards, one link each:',
 );

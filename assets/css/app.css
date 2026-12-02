@@ -719,3 +719,7 @@ html[lang="zh"] body.pub { font-family: "PingFang SC", "Hiragino Sans GB", "Micr
   .flash-x { top: 50%; right: 2px; transform: translateY(-50%); width: 44px; height: 44px; display: grid; place-items: center; font-size: 24px; }
   .music-sug-btn { min-height: 44px; align-content: center; }
 }
+
+/* Ghi chú "các lời mời cách nhau bằng dấu ;" (02/12/2026) */
+.semi-tip { margin: 4px 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent, #b33); background: color-mix(in srgb, var(--accent, #b33) 7%, transparent); border-radius: 6px; line-height: 1.5; }
+.semi-tip code { white-space: normal; word-break: break-word; }
