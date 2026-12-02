@@ -739,3 +739,11 @@ body.wd[data-theme="dienanh"] .wd-foot .wd-credit::before { content: none; }
 .wd-make { margin: 4px 0 0; font: .72rem/1.5 var(--f-ui, system-ui, sans-serif) !important; font-style: normal !important; opacity: .6; text-align: center; }
 .wd-make a { color: inherit; text-decoration: none; display: inline-block; padding: 12px 4px; margin: -12px 0; }
 .wd-make a:hover, .wd-make a:focus-visible { text-decoration: underline; color: var(--accent); }
+
+/* 02/12/2026: thiệp mời toàn màn đang hiện (html.ic-lock, cả lúc phong bì và khi đã mở) -> nút nhạc nổi LÊN TRÊN thiệp ở góc trên trái
+   (góc phải là VI|EN), bấm bật/tắt như trên trang cưới (wedding.js). Đang xem ảnh lớn (html.lb-open) thì ẩn để không đè số ảnh. */
+html.ic-lock body .music { position: fixed; top: max(10px, env(safe-area-inset-top, 0px)); left: max(10px, env(safe-area-inset-left, 0px));
+  right: auto; bottom: auto; z-index: 91; }
+html.ic-lock body .music-btn { width: 44px; height: 44px; font-size: 18px; box-shadow: 0 2px 10px rgba(0,0,0,.22); }
+html.ic-lock body .music-hint { left: 54px; right: auto; top: 50%; transform: translateY(-50%); animation-name: none; }
+html.lb-open body .music { display: none; }
