@@ -357,4 +357,6 @@ return array(
 	'Câu hỏi cho mọi khách xưng hô “{s}” (xóa hết = về mặc định).' => 'Question for every guest addressed as “{s}” (clear it all = back to default).',
 	'Khách này chưa có xưng hô — thêm xưng hô cho khách để sửa câu hỏi theo vai.' => 'This guest has no salutation yet — add one to edit the question per role.',
 	'Xem album ảnh' => "View the photo album",
+	'và Gia đình' => 'and family',
+	'Dòng tên trong thiệp của riêng khách này — vd “Anh và Gia đình” (xóa hết = tự động). Bìa vẫn ghi đủ tên.' => 'The name line inside the card for this guest only — e.g. “Mr. Hung and family” (clear it = automatic). The envelope still shows the full name.',
 );

@@ -272,4 +272,9 @@ return array(
 	'Hiện album ảnh ngay trên thiệp mời' => 'Show the photo album right on the invitation card',
 	'Hiện nút “Xem trang cưới”' => 'Show the “View the wedding page” button',
 	'Hiện nút “Xem trang cưới” cuối thiệp mời' => 'Show the “View the wedding page” button at the end of the invitation card',
+	'Thêm “và Gia đình” sau tên trong thiệp' => 'Add “and family” after the name inside the card',
+	'Tên trong thiệp' => 'Name inside the card',
+	'(trống = tự động; bìa vẫn ghi đủ tên)' => '(blank = automatic; the envelope still shows the full name)',
+	'Ẩn tên khách trong thiệp — chỉ ghi xưng hô (vd “Anh”); bìa vẫn “Kính gửi Anh Hùng”. Từng khách sửa riêng ở ô “Tên trong thiệp”.' => 'Hide guest names inside the card — show only the salutation (e.g. “Mr.”); the envelope still shows the full name. Override per guest in “Name inside the card”.',
+	'Nhiều người trên 1 dòng: cách nhau bằng dấu ; — vd “Cô Nhung; Chú Cường; Anh Dũng; Anh Nam” → mỗi người 1 link thiệp. Dán kiểu này vào bảng nhanh cũng tự tách.' => 'Several people on one line: separate them with ; — e.g. “Aunt Nhung; Uncle Cuong; Dung; Nam” → one card link each. Pasting this into the quick table splits it too.',
 );

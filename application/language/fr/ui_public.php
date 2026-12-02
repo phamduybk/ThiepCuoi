@@ -389,4 +389,6 @@ return array(
 	'Câu hỏi cho mọi khách xưng hô “{s}” (xóa hết = về mặc định).' => 'Question pour tous les invités appelés « {s} » (tout effacer = valeur par défaut).',
 	'Khách này chưa có xưng hô — thêm xưng hô cho khách để sửa câu hỏi theo vai.' => 'Cet invité n’a pas encore de formule d’appel — ajoutez-en une pour modifier la question par rôle.',
 	'Xem album ảnh' => "Voir l'album photo",
+	'và Gia đình' => 'et sa famille',
+	'Dòng tên trong thiệp của riêng khách này — vd “Anh và Gia đình” (xóa hết = tự động). Bìa vẫn ghi đủ tên.' => 'Ligne du nom dans le faire-part pour cet invité seulement — ex. « M. Hung et sa famille » (vider = automatique). L’enveloppe garde le nom complet.',
 );
