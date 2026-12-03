@@ -748,5 +748,8 @@ html.ic-lock body .music, html.ic-lock[data-theme] body.wd .music { position: fi
 html.ic-lock body .music-btn, html.ic-lock[data-theme] body.wd .music-btn { width: 48px; height: 48px; font-size: 20px; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
 html.ic-lock body .music-hint, html.ic-lock[data-theme] body.wd .music-hint { left: auto; right: 58px; top: 50%; transform: translateY(-50%); animation-name: hint-in; }
 html.lb-open body .music, html.lb-open[data-theme] body.wd .music { display: none; }
+/* 03/12/2026 (khách hàng): lúc còn PHONG BÌ không hiện nút nhạc — chạm mở thiệp là nhạc phát (wedding.js nghe cú chạm đầu tiên),
+   nút ♫ (tắt nhạc) chỉ hiện khi thiệp đã mở (html.ic-open, invite-card.js + script đầu _invite_card.php gắn). */
+html.ic-lock:not(.ic-open) body .music, html.ic-lock:not(.ic-open)[data-theme] body.wd .music { display: none; }
 /* Trang có nhạc: chừa chỗ dưới đáy thiệp để cuộn hết, phần cuối thiệp (nút Gửi, album) không nằm dưới nút ♫. */
 html.ic-lock body:has([data-music]) .ic-scroll { padding-bottom: calc(max(28px, env(safe-area-inset-bottom, 0px)) + 64px); }
