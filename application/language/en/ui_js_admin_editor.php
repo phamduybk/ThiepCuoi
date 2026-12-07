@@ -141,4 +141,8 @@ return array(
 	'Bỏ ảnh' => 'Remove photo',
 	'Xóa cột mốc' => 'Delete milestone',
 	'Ẩn cột mốc này? Chữ và ảnh vẫn được giữ, thêm lại là thấy.' => 'Hide this milestone? Its text and photo are kept — add it again to bring them back.',
+	'Hiện câu cảm ơn này cho khách' => 'Show this thank-you line to guests',
+	'Đang ẩn — khách không thấy câu này.' => 'Hidden — guests do not see this line.',
+	'Đã hiện câu cảm ơn cho khách ✓' => 'Thank-you line is now visible to guests ✓',
+	'Đã ẩn câu cảm ơn — khách không thấy nữa ✓' => 'Thank-you line hidden — guests no longer see it ✓',
 );

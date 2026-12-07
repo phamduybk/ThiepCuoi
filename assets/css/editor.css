@@ -419,3 +419,7 @@ body .ed-bar .lang-switch a.on { background: rgba(255,255,255,.16); color: #fff 
 .wd .ed-story-tools [data-st="up"], .wd .ed-story-tools [data-st="down"] { min-width: 44px; padding: 0; }
 .story-item:has(.story-img.slot-empty) [data-st="img"] { display: none; }
 @media (pointer: coarse) { .wd :is(.ed-story-tools, .ed-story-add) .btn.btn-sm { min-height: 44px; } }
+
+/* 07/12/2026: câu cảm ơn cuối trang đang ẩn — chủ nhà thấy mờ + gạch, khách không thấy (không render). */
+.wd-foot [data-edit="c.footer"].is-off { opacity: .45; text-decoration: line-through; }
+.ed-foot-bar { margin: 4px auto 18px; font-size: .95rem; }

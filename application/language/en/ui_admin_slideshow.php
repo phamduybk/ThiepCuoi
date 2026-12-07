@@ -62,4 +62,6 @@ return array(
 	'Đám cưới online' => 'Online wedding',
 	'Mời khách dự Đám cưới online (hộp "Dự đám cưới online ngay" hiện trên thiệp và trang cưới)' => 'Invite guests to the online wedding (the "Join the online wedding" box on the card and wedding page)',
 	'Tắt thì khách không thấy hộp mời này nữa. Đám cưới của hai bạn vẫn có rạp cưới 3D trên damcuoi.thiep.site như cũ.' => 'Turn off to stop showing this box to guests. Your 3D wedding hall on damcuoi.thiep.site stays as it is.',
+	'Hiện câu cảm ơn cuối trang cưới' => 'Show the thank-you line at the bottom of the wedding page',
+	'Câu này ở chân trang, ngay dưới tên hai bạn. Bỏ chọn = khách không thấy nữa. Muốn đổi chữ: bấm vào câu đó trên trang cưới để sửa.' => 'This line sits in the page footer, right under your names. Untick = guests no longer see it. To change the wording, tap the line on the wedding page and edit it.',
 );
