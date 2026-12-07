@@ -384,6 +384,7 @@ return array(
 	'Chữ bìa theo xưng hô — sửa ở Khách mời → Xưng hô & lời mời mẫu.' => '封面文字随称呼变化——请在 宾客 → 称呼与邀请模板 中修改。',
 	'Câu hỏi tham dự' => '出席询问',
 	'Câu hỏi cho mọi khách xưng hô “{s}” (xóa hết = về mặc định).' => '所有称呼为“{s}”的宾客使用此问题（全部清空 = 恢复默认）。',
+	'Câu hỏi riêng cho khách này (xóa hết = về câu theo xưng hô).' => '仅针对这位宾客的问题（全部清空 = 恢复按称呼的问题）。',
 	'Khách này chưa có xưng hô — thêm xưng hô cho khách để sửa câu hỏi theo vai.' => '该宾客尚未设置称呼——请先添加称呼，才能按角色修改问题。',
 	'Xem album ảnh' => "查看相册",
 	'và Gia đình' => '及家人',

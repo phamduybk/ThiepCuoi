@@ -79,8 +79,9 @@ body.wd { background: var(--page); color: var(--ink); font-family: var(--f-body)
 .fx[data-fx="petals"] i:nth-child(4n) { background: linear-gradient(135deg, #fff, #f7c5d0); }
 @media (prefers-reduced-motion: reduce) { .fx { display: none; } }
 /* 06/10: thiệp mời toàn màn đang che trang (html.ic-lock) -> dừng hiệu ứng rơi phía sau: không ai thấy, mà nền mờ
-   backdrop-filter của thiệp phải vẽ lại mỗi khung khi có vật chuyển động bên dưới (nặng trên điện thoại). */
-html.ic-lock .fx { display: none; }
+   backdrop-filter của thiệp phải vẽ lại mỗi khung khi có vật chuyển động bên dưới (nặng trên điện thoại).
+   06/12: thiệp ĐÃ MỞ thì hiệu ứng nổi LÊN TRÊN thiệp (cuối file, z-index 78) — nằm trên nên không bắt nền mờ vẽ lại; phong bì vẫn tắt. */
+html.ic-lock:not(.ic-open) .fx { display: none; }
 
 /* ── Thanh menu ──────────────────────────────────────────── */
 /* Nhảy tới mục từ menu: tiêu đề không nằm sát/khuất dưới thanh menu cố định (R2-27). */
@@ -751,5 +752,8 @@ html.lb-open body .music, html.lb-open[data-theme] body.wd .music { display: non
 /* 03/12/2026 (khách hàng): lúc còn PHONG BÌ không hiện nút nhạc — chạm mở thiệp là nhạc phát (wedding.js nghe cú chạm đầu tiên),
    nút ♫ (tắt nhạc) chỉ hiện khi thiệp đã mở (html.ic-open, invite-card.js + script đầu _invite_card.php gắn). */
 html.ic-lock:not(.ic-open) body .music, html.ic-lock:not(.ic-open)[data-theme] body.wd .music { display: none; }
+/* 06/12/2026 (khách hàng): hiệu ứng rơi (hoa, tim, tuyết… — settings fx) hiện TRÊN thiệp sau khi khách mở phong bì.
+   78 = trên thiệp (.ic 75), dưới xem ảnh lớn (.lb 80), nút nhạc (91), hộp Đám cưới online (.dco 140); không nhận chạm (.fx pointer-events none). */
+html.ic-lock.ic-open .fx { z-index: 78; }
 /* Trang có nhạc: chừa chỗ dưới đáy thiệp để cuộn hết, phần cuối thiệp (nút Gửi, album) không nằm dưới nút ♫. */
 html.ic-lock body:has([data-music]) .ic-scroll { padding-bottom: calc(max(28px, env(safe-area-inset-bottom, 0px)) + 64px); }

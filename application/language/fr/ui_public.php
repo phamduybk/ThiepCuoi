@@ -387,6 +387,7 @@ return array(
 	'Chữ bìa theo xưng hô — sửa ở Khách mời → Xưng hô & lời mời mẫu.' => 'Le texte de couverture suit la formule d’appel — modifiez-le dans Invités → Formules d’appel.',
 	'Câu hỏi tham dự' => 'Question de présence',
 	'Câu hỏi cho mọi khách xưng hô “{s}” (xóa hết = về mặc định).' => 'Question pour tous les invités appelés « {s} » (tout effacer = valeur par défaut).',
+	'Câu hỏi riêng cho khách này (xóa hết = về câu theo xưng hô).' => 'Question propre à cet invité (tout effacer = revenir à la question selon son titre).',
 	'Khách này chưa có xưng hô — thêm xưng hô cho khách để sửa câu hỏi theo vai.' => 'Cet invité n’a pas encore de formule d’appel — ajoutez-en une pour modifier la question par rôle.',
 	'Xem album ảnh' => "Voir l'album photo",
 	'và Gia đình' => 'et sa famille',
