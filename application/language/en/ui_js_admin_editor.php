@@ -145,4 +145,13 @@ return array(
 	'Đang ẩn — khách không thấy câu này.' => 'Hidden — guests do not see this line.',
 	'Đã hiện câu cảm ơn cho khách ✓' => 'Thank-you line is now visible to guests ✓',
 	'Đã ẩn câu cảm ơn — khách không thấy nữa ✓' => 'Thank-you line hidden — guests no longer see it ✓',
+	'Theo giao diện' => 'Follow the theme',
+	'Xếp gạch' => 'Masonry',
+	'To nhỏ xen kẽ' => 'Mixed big & small',
+	'Lưới vuông' => 'Square grid',
+	'Ảnh dán Polaroid' => 'Polaroid prints',
+	'Cuộn ngang' => 'Film strip',
+	'Kiểu hiển thị album' => 'Album display style',
+	'Kiểu hiển thị album:' => 'Album display style:',
+	'Đã đổi kiểu album — bấm "Cho khách xem" để khách thấy ✓' => 'Album style changed — tap "Show guests" to publish ✓',
 );

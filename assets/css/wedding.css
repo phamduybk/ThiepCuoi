@@ -757,3 +757,60 @@ html.ic-lock:not(.ic-open) body .music, html.ic-lock:not(.ic-open)[data-theme] b
 html.ic-lock.ic-open .fx { z-index: 78; }
 /* Trang có nhạc: chừa chỗ dưới đáy thiệp để cuộn hết, phần cuối thiệp (nút Gửi, album) không nằm dưới nút ♫. */
 html.ic-lock body:has([data-music]) .ic-scroll { padding-bottom: calc(max(28px, env(safe-area-inset-bottom, 0px)) + 64px); }
+
+/* ── 09/12/2026: Kiểu hiển thị album ảnh (settings.gallery_style, data-gs trên .wd-gallery; '' = theo giao diện) ──
+   Phủ lên mọi giao diện thường/VIP bằng !important, giữ trang trí ô của giao diện (viền, bo góc) trừ Polaroid. */
+.wd-gallery:is([data-gs="masonry"], [data-gs="mosaic"], [data-gs="grid"], [data-gs="polaroid"], [data-gs="film"]) {
+  columns: auto !important; grid-template-rows: none !important; grid-auto-flow: row !important; max-width: 1180px !important;
+  margin-left: auto !important; margin-right: auto !important; }
+.wd-gallery:is([data-gs="masonry"], [data-gs="mosaic"], [data-gs="grid"], [data-gs="polaroid"], [data-gs="film"]) > .wd-g {
+  grid-column: auto !important; grid-row: auto !important; margin: 0 !important; width: auto !important; height: auto !important;
+  transform: none !important; flex: none !important; }
+.wd-gallery:is([data-gs="masonry"], [data-gs="mosaic"], [data-gs="grid"], [data-gs="polaroid"], [data-gs="film"]) > .wd-g img {
+  width: 100% !important; height: 100% !important; max-width: none !important; object-fit: cover !important; }
+
+/* 1. Xếp gạch: cột dọc, mỗi ảnh giữ đúng khung gốc (ảnh dọc cao, ảnh ngang thấp). */
+.wd-gallery[data-gs="masonry"] { display: block !important; columns: 3 240px !important; column-gap: 14px !important; }
+.wd-gallery[data-gs="masonry"] > .wd-g { aspect-ratio: auto !important; break-inside: avoid; margin: 0 0 14px !important; }
+.wd-gallery[data-gs="masonry"] > .wd-g img { height: auto !important; aspect-ratio: auto !important; }
+
+/* 2. To nhỏ xen kẽ: lưới 4 cột, cứ 6 ảnh có 1 ảnh lớn 2×2 + 1 ảnh đứng cao. */
+.wd-gallery[data-gs="mosaic"] { display: grid !important; grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  grid-auto-rows: clamp(140px, 17vw, 240px) !important; grid-auto-flow: dense !important; gap: 10px !important; }
+.wd-gallery[data-gs="mosaic"] > .wd-g { aspect-ratio: auto !important; height: 100% !important; }
+.wd-gallery[data-gs="mosaic"] > .wd-g:nth-child(6n + 1) { grid-column: span 2 !important; grid-row: span 2 !important; }
+.wd-gallery[data-gs="mosaic"] > .wd-g:nth-child(6n + 5) { grid-row: span 2 !important; }
+
+/* 3. Lưới vuông đều. */
+.wd-gallery[data-gs="grid"] { display: grid !important; grid-template-columns: repeat(4, minmax(0, 1fr)) !important; grid-auto-rows: auto !important; gap: 8px !important; }
+.wd-gallery[data-gs="grid"] > .wd-g { aspect-ratio: 1 !important; }
+
+/* 4. Ảnh dán Polaroid: khung trắng, chừa lề dưới, xoay nghiêng nhẹ xen kẽ. */
+.wd-gallery[data-gs="polaroid"] { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)) !important;
+  grid-auto-rows: auto !important; gap: 34px 28px !important; padding: 10px 14px 20px !important; }
+.wd-gallery[data-gs="polaroid"] > .wd-g { aspect-ratio: auto !important; overflow: visible !important; background: #fffdf8 !important;
+  padding: 10px 10px 40px !important; border: 0 !important; border-radius: 3px !important; outline: 0 !important;
+  box-shadow: 0 10px 22px rgba(40, 25, 15, .2), 0 1px 3px rgba(40, 25, 15, .15) !important; transform: rotate(-2.2deg) !important; transition: transform .3s; }
+.wd-gallery[data-gs="polaroid"] > .wd-g:nth-child(2n) { transform: rotate(1.8deg) !important; }
+.wd-gallery[data-gs="polaroid"] > .wd-g:nth-child(3n) { transform: rotate(-.6deg) !important; }
+.wd-gallery[data-gs="polaroid"] > .wd-g:hover { transform: rotate(0) scale(1.03) !important; z-index: 2; }
+.wd-gallery[data-gs="polaroid"] > .wd-g img { aspect-ratio: 1 !important; height: auto !important; border-radius: 0 !important; transform: none !important; }
+.wd-gallery[data-gs="polaroid"] > .wd-g::after, .wd-gallery[data-gs="polaroid"] > .wd-g::before { display: none !important; }
+
+/* 5. Cuộn ngang như cuộn phim: một hàng ảnh cao bằng nhau, vuốt ngang. */
+.wd-gallery[data-gs="film"] { display: flex !important; flex-wrap: nowrap !important; gap: 10px !important; max-width: none !important;
+  overflow-x: auto !important; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; padding: 4px max(16px, calc((100vw - 1180px) / 2)) 14px !important;
+  scrollbar-width: thin; scrollbar-color: var(--accent) transparent; -webkit-overflow-scrolling: touch; }
+.wd-gallery[data-gs="film"] > .wd-g { flex: 0 0 auto !important; height: clamp(260px, 44vw, 440px) !important; aspect-ratio: auto !important; scroll-snap-align: center; }
+.wd-gallery[data-gs="film"] > .wd-g img { width: auto !important; height: 100% !important; }
+
+@media (max-width: 760px) {
+  .wd-gallery[data-gs="masonry"] { columns: 2 !important; column-gap: 6px !important; }
+  .wd-gallery[data-gs="masonry"] > .wd-g { margin-bottom: 6px !important; }
+  .wd-gallery[data-gs="mosaic"] { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; grid-auto-rows: 40vw !important; gap: 6px !important; }
+  .wd-gallery[data-gs="grid"] { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 4px !important; }
+  .wd-gallery[data-gs="polaroid"] { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 22px 16px !important; padding: 8px 10px 16px !important; }
+  .wd-gallery[data-gs="polaroid"] > .wd-g { padding: 6px 6px 24px !important; }
+  .wd-gallery[data-gs="film"] { gap: 6px !important; }
+  .wd-gallery[data-gs="film"] > .wd-g { height: 62vw !important; max-height: 70svh; }
+}

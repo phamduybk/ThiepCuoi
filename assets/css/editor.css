@@ -423,3 +423,12 @@ body .ed-bar .lang-switch a.on { background: rgba(255,255,255,.16); color: #fff 
 /* 07/12/2026: câu cảm ơn cuối trang đang ẩn — chủ nhà thấy mờ + gạch, khách không thấy (không render). */
 .wd-foot [data-edit="c.footer"].is-off { opacity: .45; text-decoration: line-through; }
 .ed-foot-bar { margin: 4px auto 18px; font-size: .95rem; }
+
+/* 09/12/2026: thanh chọn kiểu hiển thị album (chỉ bản nháp). */
+.ed-gs-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; max-width: 900px; margin: 0 auto 22px; padding: 10px 12px;
+  border: 1px dashed color-mix(in srgb, var(--accent) 55%, transparent); border-radius: 14px; background: color-mix(in srgb, var(--paper, #fff) 88%, transparent);
+  font: 500 .92rem/1.2 var(--f-ui, system-ui, sans-serif); color: var(--ink, #333); }
+.ed-gs-h { flex-basis: 100%; text-align: center; opacity: .8; }
+.ed-gs-opt { min-height: 40px; padding: 8px 14px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.ed-gs-opt.on { background: var(--accent); border-color: var(--accent); color: #fff; }

@@ -563,4 +563,12 @@ return array(
 	'ẩn — khách không thấy' => 'hidden — guests can’t see it',
 	'có mật khẩu — khách chỉ thấy thẻ khóa' => 'password — guests only see a locked card',
 	'Ảnh chưa được gửi trọn vẹn (file bị cắt dở) — hãy gửi lại ảnh này.' => 'This photo didn’t upload completely (the file is cut off) — please send it again.',   // QA3-08 ảnh cắt dở
+	'Kiểu hiển thị album ảnh' => 'Album display style',
+	'Theo giao diện' => 'Follow the theme',
+	'Xếp gạch (giữ nguyên khung ảnh)' => 'Masonry (keeps each photo\'s shape)',
+	'To nhỏ xen kẽ' => 'Mixed big & small',
+	'Lưới vuông đều' => 'Even square grid',
+	'Ảnh dán Polaroid' => 'Polaroid prints',
+	'Cuộn ngang như cuộn phim' => 'Horizontal film strip',
+	'Kiểu hiển thị không hợp lệ.' => 'Invalid display style.',
 );
