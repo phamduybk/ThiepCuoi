@@ -767,7 +767,11 @@ html.ic-lock body:has([data-music]) .ic-scroll { padding-bottom: calc(max(28px, 
   grid-column: auto !important; grid-row: auto !important; margin: 0 !important; width: auto !important; height: auto !important;
   transform: none !important; flex: none !important; }
 .wd-gallery:is([data-gs="masonry"], [data-gs="mosaic"], [data-gs="grid"], [data-gs="polaroid"], [data-gs="film"]) > .wd-g img {
-  width: 100% !important; height: 100% !important; max-width: none !important; object-fit: cover !important; }
+  width: 100% !important; height: 100% !important; max-width: none !important; object-fit: cover !important;
+  position: static !important; inset: auto !important; min-height: 0 !important; max-height: none !important; clip-path: none !important;
+  display: block; transform: none !important; transition: transform .5s; }
+/* Giao diện VIP (pha lê, hồng nhung…) đặt ảnh position:absolute -> kiểu riêng đưa ảnh về dòng chảy; giữ hiệu ứng phóng khi rê chuột. */
+.wd-gallery:is([data-gs="masonry"], [data-gs="mosaic"], [data-gs="grid"], [data-gs="film"]) > .wd-g:hover img { transform: scale(1.05) !important; }
 
 /* 1. Xếp gạch: cột dọc, mỗi ảnh giữ đúng khung gốc (ảnh dọc cao, ảnh ngang thấp). */
 .wd-gallery[data-gs="masonry"] { display: block !important; columns: 3 240px !important; column-gap: 14px !important; }
