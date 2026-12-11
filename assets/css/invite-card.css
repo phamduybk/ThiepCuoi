@@ -209,15 +209,44 @@ html.ic-lock, html.ic-lock body { overflow: hidden; }
 .ic-album { margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--ic-line); display: grid; gap: 12px; justify-items: center; }
 .ic-album-title { margin: 0; font: var(--name-style, normal) 400 1.5rem/1.2 var(--f-name, Georgia, serif); color: var(--accent-ink, var(--accent)); }
 .ic-album-grid { width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; grid-auto-flow: dense; }
-/* 11/12/2026: khối 10 ảnh lặp lại — [1 lớn 2×2 | 2 nhỏ] [2 nhỏ | 1 lớn 2×2] [3 nhỏ] [1 tràn ngang 3×3]. Ô nào cũng vuông (aspect-ratio 1). */
-.ic-album-ph:nth-child(10n + 1) { grid-column: span 2; grid-row: span 2; }
-.ic-album-ph:nth-child(10n + 5) { grid-column: 1; }
-.ic-album-ph:nth-child(10n + 6) { grid-column: 2 / span 2; grid-row: span 2; }
-.ic-album-ph:nth-child(10n + 10) { grid-column: 1 / -1; grid-row: span 3; }
+/* 11/12/2026: khối 10 ảnh lặp lại — [1 lớn 2×2 | 2 nhỏ] [2 nhỏ | 1 lớn 2×2] [3 nhỏ] [1 tràn ngang 3×3]. Ô nào cũng vuông (aspect-ratio 1).
+   Kiểu khác chọn được (settings.card_album_style -> data-gs): grid | masonry | mosaic | polaroid | film. */
+.ic-album-grid[data-gs="collage"] .ic-album-ph:nth-child(10n + 1) { grid-column: span 2; grid-row: span 2; }
+.ic-album-grid[data-gs="collage"] .ic-album-ph:nth-child(10n + 5) { grid-column: 1; }
+.ic-album-grid[data-gs="collage"] .ic-album-ph:nth-child(10n + 6) { grid-column: 2 / span 2; grid-row: span 2; }
+.ic-album-grid[data-gs="collage"] .ic-album-ph:nth-child(10n + 10) { grid-column: 1 / -1; grid-row: span 3; }
 .ic-album-ph { display: block; aspect-ratio: 1; overflow: hidden; border-radius: 4px; background: var(--ic-line); }
 .ic-album-ph[hidden] { display: none; }
 .ic-album-ph img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s; }
 .ic-album-ph:hover img { transform: scale(1.04); }
+/* Xếp gạch: 2 cột dọc, ảnh giữ đúng khung gốc. */
+.ic-album-grid[data-gs="masonry"] { display: block; columns: 2; column-gap: 6px; }
+.ic-album-grid[data-gs="masonry"] .ic-album-ph { aspect-ratio: auto; break-inside: avoid; margin-bottom: 6px; }
+.ic-album-grid[data-gs="masonry"] .ic-album-ph img { height: auto; }
+/* To nhỏ xen kẽ: 2 cột, cứ 6 ảnh có 1 ảnh tràn ngang + 1 ảnh đứng cao. */
+.ic-album-grid[data-gs="mosaic"] { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: minmax(0, 1fr); }
+.ic-album-grid[data-gs="mosaic"] .ic-album-ph:nth-child(6n + 1) { grid-column: 1 / -1; aspect-ratio: 2; }
+.ic-album-grid[data-gs="mosaic"] .ic-album-ph:nth-child(6n + 3) { grid-row: span 2; aspect-ratio: auto; }
+/* Ảnh dán Polaroid: khung trắng, lề dưới dày, nghiêng nhẹ xen kẽ. */
+.ic-album-grid[data-gs="polaroid"] { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 14px; padding: 6px 6px 12px; }
+.ic-album-grid[data-gs="polaroid"] .ic-album-ph { aspect-ratio: auto; overflow: visible; background: #fffdf8; padding: 6px 6px 24px; border-radius: 2px;
+  box-shadow: 0 8px 18px rgba(40, 25, 15, .2), 0 1px 3px rgba(40, 25, 15, .15); transform: rotate(-2deg); transition: transform .3s; }
+.ic-album-grid[data-gs="polaroid"] .ic-album-ph:nth-child(2n) { transform: rotate(1.6deg); }
+.ic-album-grid[data-gs="polaroid"] .ic-album-ph:nth-child(3n) { transform: rotate(-.5deg); }
+.ic-album-grid[data-gs="polaroid"] .ic-album-ph img { aspect-ratio: 1; height: auto; }
+.ic-album-grid[data-gs="polaroid"] .ic-album-ph:hover img { transform: none; }
+/* Cuộn ngang như cuộn phim: một hàng ảnh cao bằng nhau, vuốt ngang. */
+.ic-album-grid[data-gs="film"] { display: flex; gap: 6px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory;
+  padding-bottom: 8px; scrollbar-width: thin; scrollbar-color: var(--accent) transparent; -webkit-overflow-scrolling: touch; }
+.ic-album-grid[data-gs="film"] .ic-album-ph { flex: 0 0 auto; height: min(62vw, 320px); aspect-ratio: auto; scroll-snap-align: center; }
+.ic-album-grid[data-gs="film"] .ic-album-ph[hidden] { display: none; }
+.ic-album-grid[data-gs="film"] .ic-album-ph img { width: auto; height: 100%; }
+/* Thanh chọn kiểu album — chỉ chủ nhà xem trước thiệp. */
+.ic-gs-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.ic-gs-bar button { min-height: 36px; padding: 0 12px; border-radius: 999px; border: 1px dashed var(--ic-line, var(--accent)); background: transparent;
+  color: var(--accent-ink, var(--accent)); font: inherit; font-size: .8rem; cursor: pointer; }
+.ic-gs-bar button[aria-pressed="true"] { background: var(--accent); border-style: solid; border-color: var(--accent); color: #fff; }
+@media (pointer: coarse) { .ic-gs-bar button { min-height: 44px; } }
 
 /* Nút nhỏ mở lại thiệp sau khi đã vào trang cưới (nút nhạc ở góc phải). */
 .ic-reopen {

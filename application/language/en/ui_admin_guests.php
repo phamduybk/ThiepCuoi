@@ -330,4 +330,7 @@ return array(
 	'trống = tự động theo xưng hô; dùng {xung_ho} và {chung_toi} để tự đổi theo từng khách' => 'empty = automatic by form of address; use {xung_ho} and {chung_toi} to adapt to each guest',
 	'Sự hiện diện của {xung_ho} là niềm vinh hạnh của {chung_toi} ♡' => 'Thank you, {xung_ho}, for celebrating with {chung_toi} ♡',
 	'Sửa ngay trên thiệp: mở thiệp của 1 khách, bấm vào lời cảm ơn — khách có xưng hô thì đổi cho mọi khách cùng xưng hô.' => 'Edit right on the card: open a guest\'s card and tap the thank-you note — for a guest with a form of address it changes for everyone addressed the same way.',
+	'Kiểu album trên thiệp' => 'Album style on the card',
+	'Khối 10 ảnh lớn nhỏ' => '10-photo big & small blocks',
+	'Kiểu album không hợp lệ.' => 'Invalid album style.',
 );

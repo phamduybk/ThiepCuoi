@@ -395,4 +395,11 @@ return array(
 	'chúng mình' => '我们',
 	'Lời cảm ơn cho mọi khách xưng hô “{s}” (xóa hết = về câu tự động).' => '所有称呼为“{s}”的宾客的感谢语（清空即恢复自动文字）。',
 	'Lời cảm ơn chung cho khách không có xưng hô (xóa hết = về câu tự động).' => '没有称呼的宾客的通用感谢语（清空即恢复自动文字）。',
+	'Kiểu album trên thiệp' => '请柬相册样式',
+	'Khối 10 ảnh' => '10张图块',
+	'Lưới vuông' => '方格',
+	'Xếp gạch' => '瀑布流',
+	'To nhỏ xen kẽ' => '大小交错',
+	'Ảnh dán Polaroid' => '拍立得',
+	'Cuộn ngang' => '横向滚动',
 );

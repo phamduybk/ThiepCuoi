@@ -398,4 +398,11 @@ return array(
 	'chúng mình' => 'nous',
 	'Lời cảm ơn cho mọi khách xưng hô “{s}” (xóa hết = về câu tự động).' => 'Mot de remerciement pour tous les invités appelés « {s} » (effacez pour revenir au texte automatique).',
 	'Lời cảm ơn chung cho khách không có xưng hô (xóa hết = về câu tự động).' => 'Mot de remerciement commun aux invités sans formule d’appel (effacez pour revenir au texte automatique).',
+	'Kiểu album trên thiệp' => 'Style de l\'album sur le faire-part',
+	'Khối 10 ảnh' => 'Blocs de 10 photos',
+	'Lưới vuông' => 'Grille carrée',
+	'Xếp gạch' => 'Mosaïque en colonnes',
+	'To nhỏ xen kẽ' => 'Grandes et petites',
+	'Ảnh dán Polaroid' => 'Polaroïd',
+	'Cuộn ngang' => 'Défilement horizontal',
 );

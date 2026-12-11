@@ -366,4 +366,11 @@ return array(
 	'chúng mình' => 'us',
 	'Lời cảm ơn cho mọi khách xưng hô “{s}” (xóa hết = về câu tự động).' => 'Thank-you note for every guest addressed as “{s}” (clear it to go back to the automatic text).',
 	'Lời cảm ơn chung cho khách không có xưng hô (xóa hết = về câu tự động).' => 'Shared thank-you note for guests without a form of address (clear it to go back to the automatic text).',
+	'Kiểu album trên thiệp' => 'Album style on the card',
+	'Khối 10 ảnh' => '10-photo blocks',
+	'Lưới vuông' => 'Square grid',
+	'Xếp gạch' => 'Masonry',
+	'To nhỏ xen kẽ' => 'Big & small mix',
+	'Ảnh dán Polaroid' => 'Polaroid prints',
+	'Cuộn ngang' => 'Horizontal scroll',
 );
