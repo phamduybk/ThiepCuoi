@@ -208,7 +208,12 @@ html.ic-lock, html.ic-lock body { overflow: hidden; }
 /* Album ảnh ngay trên thiệp (settings.card_album, 22/11/2026): lưới 3 cột ô vuông, bấm = lightbox chung (app.js). */
 .ic-album { margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--ic-line); display: grid; gap: 12px; justify-items: center; }
 .ic-album-title { margin: 0; font: var(--name-style, normal) 400 1.5rem/1.2 var(--f-name, Georgia, serif); color: var(--accent-ink, var(--accent)); }
-.ic-album-grid { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.ic-album-grid { width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; grid-auto-flow: dense; }
+/* 11/12/2026: khối 10 ảnh lặp lại — [1 lớn 2×2 | 2 nhỏ] [2 nhỏ | 1 lớn 2×2] [3 nhỏ] [1 tràn ngang 3×3]. Ô nào cũng vuông (aspect-ratio 1). */
+.ic-album-ph:nth-child(10n + 1) { grid-column: span 2; grid-row: span 2; }
+.ic-album-ph:nth-child(10n + 5) { grid-column: 1; }
+.ic-album-ph:nth-child(10n + 6) { grid-column: 2 / span 2; grid-row: span 2; }
+.ic-album-ph:nth-child(10n + 10) { grid-column: 1 / -1; grid-row: span 3; }
 .ic-album-ph { display: block; aspect-ratio: 1; overflow: hidden; border-radius: 4px; background: var(--ic-line); }
 .ic-album-ph[hidden] { display: none; }
 .ic-album-ph img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s; }
@@ -415,3 +420,6 @@ html:is([lang="th"], [lang="lo"], [lang="zh"]) .ic :is(.ic-names, .ic-names *, .
 @media (pointer: coarse) { .ic-tool-sw button, .ic-tool-pick { width: 34px; height: 34px; } .ic-tool-row > button { min-height: 44px; } }
 /* Chủ nhà xem trước: nhãn trên bìa nhận chạm để chọn chỉnh cỡ/màu (khách giữ pointer-events: none — chạm bìa = mở thiệp). */
 .ic[data-preview="1"] .ic-env-to, .ic[data-preview="1"] .ic-env-to [data-ic-k] { pointer-events: auto; cursor: pointer; }
+
+/* 11/12/2026: lời cảm ơn cuối thiệp (settings.card_thanks). */
+.ic-thanks { margin: 26px auto 0; max-width: 30em; text-align: center; font: var(--name-style, italic) 400 1.15rem/1.55 var(--f-name, Georgia, serif); color: var(--accent-ink, var(--accent)); }

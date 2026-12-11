@@ -325,4 +325,9 @@ return array(
 	'Đã lưu bản Nhà gái.' => 'Bride\'s side saved.',
 	'Đã tạo bản Nhà gái (chép từ Nhà trai) — sửa ngày giờ, địa điểm bên dưới rồi bấm Lưu.' => 'Bride\'s side created (copied from the groom\'s side) — edit the date and venue below, then Save.',
 	'Đã xóa bản Nhà gái — khách Nhà gái thấy lại thông tin chung (Nhà trai).' => 'Bride\'s side deleted — bride\'s guests see the shared (groom\'s side) info again.',
+	'Hiện lời cảm ơn cuối thiệp' => 'Show a thank-you note at the end of the card',
+	'Lời cảm ơn chung' => 'Shared thank-you note',
+	'trống = tự động theo xưng hô; dùng {xung_ho} và {chung_toi} để tự đổi theo từng khách' => 'empty = automatic by form of address; use {xung_ho} and {chung_toi} to adapt to each guest',
+	'Sự hiện diện của {xung_ho} là niềm vinh hạnh của {chung_toi} ♡' => 'Thank you, {xung_ho}, for celebrating with {chung_toi} ♡',
+	'Sửa ngay trên thiệp: mở thiệp của 1 khách, bấm vào lời cảm ơn — khách có xưng hô thì đổi cho mọi khách cùng xưng hô.' => 'Edit right on the card: open a guest\'s card and tap the thank-you note — for a guest with a form of address it changes for everyone addressed the same way.',
 );

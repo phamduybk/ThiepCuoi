@@ -360,4 +360,10 @@ return array(
 	'Xem album ảnh' => "View the photo album",
 	'và Gia đình' => 'and family',
 	'Dòng tên trong thiệp của riêng khách này — vd “Anh và Gia đình” (xóa hết = tự động). Bìa vẫn ghi đủ tên.' => 'The name line inside the card for this guest only — e.g. “Mr. Hung and family” (clear it = automatic). The envelope still shows the full name.',
+	'Sự hiện diện của bạn là niềm vinh hạnh của chúng mình ♡' => 'Your presence would mean the world to us ♡',
+	'Lời cảm ơn' => 'Thank-you note',
+	'bạn' => 'you',
+	'chúng mình' => 'us',
+	'Lời cảm ơn cho mọi khách xưng hô “{s}” (xóa hết = về câu tự động).' => 'Thank-you note for every guest addressed as “{s}” (clear it to go back to the automatic text).',
+	'Lời cảm ơn chung cho khách không có xưng hô (xóa hết = về câu tự động).' => 'Shared thank-you note for guests without a form of address (clear it to go back to the automatic text).',
 );

@@ -760,18 +760,18 @@ html.ic-lock body:has([data-music]) .ic-scroll { padding-bottom: calc(max(28px, 
 
 /* ── 09/12/2026: Kiểu hiển thị album ảnh (settings.gallery_style, data-gs trên .wd-gallery; '' = theo giao diện) ──
    Phủ lên mọi giao diện thường/VIP bằng !important, giữ trang trí ô của giao diện (viền, bo góc) trừ Polaroid. */
-.wd-gallery:is([data-gs="masonry"], [data-gs="mosaic"], [data-gs="grid"], [data-gs="polaroid"], [data-gs="film"]) {
+.wd-gallery:is([data-gs="masonry"], [data-gs="mosaic"], [data-gs="grid"], [data-gs="polaroid"], [data-gs="film"], [data-gs="collage"]) {
   columns: auto !important; grid-template-rows: none !important; grid-auto-flow: row !important; max-width: 1180px !important;
   margin-left: auto !important; margin-right: auto !important; }
-.wd-gallery:is([data-gs="masonry"], [data-gs="mosaic"], [data-gs="grid"], [data-gs="polaroid"], [data-gs="film"]) > .wd-g {
+.wd-gallery:is([data-gs="masonry"], [data-gs="mosaic"], [data-gs="grid"], [data-gs="polaroid"], [data-gs="film"], [data-gs="collage"]) > .wd-g {
   grid-column: auto !important; grid-row: auto !important; margin: 0 !important; width: auto !important; height: auto !important;
   transform: none !important; flex: none !important; }
-.wd-gallery:is([data-gs="masonry"], [data-gs="mosaic"], [data-gs="grid"], [data-gs="polaroid"], [data-gs="film"]) > .wd-g img {
+.wd-gallery:is([data-gs="masonry"], [data-gs="mosaic"], [data-gs="grid"], [data-gs="polaroid"], [data-gs="film"], [data-gs="collage"]) > .wd-g img {
   width: 100% !important; height: 100% !important; max-width: none !important; object-fit: cover !important;
   position: static !important; inset: auto !important; min-height: 0 !important; max-height: none !important; clip-path: none !important;
   display: block; transform: none !important; transition: transform .5s; }
 /* Giao diện VIP (pha lê, hồng nhung…) đặt ảnh position:absolute -> kiểu riêng đưa ảnh về dòng chảy; giữ hiệu ứng phóng khi rê chuột. */
-.wd-gallery:is([data-gs="masonry"], [data-gs="mosaic"], [data-gs="grid"], [data-gs="film"]) > .wd-g:hover img { transform: scale(1.05) !important; }
+.wd-gallery:is([data-gs="masonry"], [data-gs="mosaic"], [data-gs="grid"], [data-gs="film"], [data-gs="collage"]) > .wd-g:hover img { transform: scale(1.05) !important; }
 
 /* 1. Xếp gạch: cột dọc, mỗi ảnh giữ đúng khung gốc (ảnh dọc cao, ảnh ngang thấp). */
 .wd-gallery[data-gs="masonry"] { display: block !important; columns: 3 240px !important; column-gap: 14px !important; }
@@ -808,7 +808,17 @@ html.ic-lock body:has([data-music]) .ic-scroll { padding-bottom: calc(max(28px, 
 .wd-gallery[data-gs="film"] > .wd-g { flex: 0 0 auto !important; height: clamp(260px, 44vw, 440px) !important; aspect-ratio: auto !important; scroll-snap-align: center; }
 .wd-gallery[data-gs="film"] > .wd-g img { width: auto !important; height: 100% !important; }
 
+/* 6. Khối 10 ảnh lặp lại (11/12/2026, giống album trên thiệp): [lớn 2×2 | 2 nhỏ] [2 nhỏ | lớn 2×2] [3 nhỏ] [1 tràn 3×3]. */
+.wd-gallery[data-gs="collage"] { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; grid-auto-rows: auto !important;
+  grid-auto-flow: dense !important; gap: 8px !important; max-width: 820px !important; }
+.wd-gallery[data-gs="collage"] > * { aspect-ratio: 1 !important; }
+.wd-gallery[data-gs="collage"] > :nth-child(10n + 1) { grid-column: span 2 !important; grid-row: span 2 !important; }
+.wd-gallery[data-gs="collage"] > :nth-child(10n + 5) { grid-column: 1 !important; }
+.wd-gallery[data-gs="collage"] > :nth-child(10n + 6) { grid-column: 2 / span 2 !important; grid-row: span 2 !important; }
+.wd-gallery[data-gs="collage"] > :nth-child(10n + 10) { grid-column: 1 / -1 !important; grid-row: span 3 !important; }
+
 @media (max-width: 760px) {
+  .wd-gallery[data-gs="collage"] { gap: 4px !important; }
   .wd-gallery[data-gs="masonry"] { columns: 2 !important; column-gap: 6px !important; }
   .wd-gallery[data-gs="masonry"] > .wd-g { margin-bottom: 6px !important; }
   .wd-gallery[data-gs="mosaic"] { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; grid-auto-rows: 40vw !important; gap: 6px !important; }

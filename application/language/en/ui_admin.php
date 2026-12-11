@@ -571,4 +571,5 @@ return array(
 	'Ảnh dán Polaroid' => 'Polaroid prints',
 	'Cuộn ngang như cuộn phim' => 'Horizontal film strip',
 	'Kiểu hiển thị không hợp lệ.' => 'Invalid display style.',
+	'Khối 10 ảnh lớn nhỏ (như album trên thiệp)' => '10-photo big & small blocks (like the card album)',
 );

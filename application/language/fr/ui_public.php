@@ -392,4 +392,10 @@ return array(
 	'Xem album ảnh' => "Voir l'album photo",
 	'và Gia đình' => 'et sa famille',
 	'Dòng tên trong thiệp của riêng khách này — vd “Anh và Gia đình” (xóa hết = tự động). Bìa vẫn ghi đủ tên.' => 'Ligne du nom dans le faire-part pour cet invité seulement — ex. « M. Hung et sa famille » (vider = automatique). L’enveloppe garde le nom complet.',
+	'Sự hiện diện của bạn là niềm vinh hạnh của chúng mình ♡' => 'Votre présence serait pour nous un immense honneur ♡',
+	'Lời cảm ơn' => 'Mot de remerciement',
+	'bạn' => 'vous',
+	'chúng mình' => 'nous',
+	'Lời cảm ơn cho mọi khách xưng hô “{s}” (xóa hết = về câu tự động).' => 'Mot de remerciement pour tous les invités appelés « {s} » (effacez pour revenir au texte automatique).',
+	'Lời cảm ơn chung cho khách không có xưng hô (xóa hết = về câu tự động).' => 'Mot de remerciement commun aux invités sans formule d’appel (effacez pour revenir au texte automatique).',
 );

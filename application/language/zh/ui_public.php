@@ -389,4 +389,10 @@ return array(
 	'Xem album ảnh' => "查看相册",
 	'và Gia đình' => '及家人',
 	'Dòng tên trong thiệp của riêng khách này — vd “Anh và Gia đình” (xóa hết = tự động). Bìa vẫn ghi đủ tên.' => '仅此宾客请柬内的称呼行，例如“阿雄及家人”（清空 = 自动）。信封仍显示全名。',
+	'Sự hiện diện của bạn là niềm vinh hạnh của chúng mình ♡' => '您的光临是我们莫大的荣幸 ♡',
+	'Lời cảm ơn' => '感谢语',
+	'bạn' => '您',
+	'chúng mình' => '我们',
+	'Lời cảm ơn cho mọi khách xưng hô “{s}” (xóa hết = về câu tự động).' => '所有称呼为“{s}”的宾客的感谢语（清空即恢复自动文字）。',
+	'Lời cảm ơn chung cho khách không có xưng hô (xóa hết = về câu tự động).' => '没有称呼的宾客的通用感谢语（清空即恢复自动文字）。',
 );

@@ -154,4 +154,5 @@ return array(
 	'Kiểu hiển thị album' => 'Album display style',
 	'Kiểu hiển thị album:' => 'Album display style:',
 	'Đã đổi kiểu album — bấm "Cho khách xem" để khách thấy ✓' => 'Album style changed — tap "Show guests" to publish ✓',
+	'Khối 10 ảnh' => '10-photo blocks',
 );
