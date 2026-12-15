@@ -73,4 +73,5 @@ return array(
 	'Xong ✓' => 'Done ✓',
 	'Không sao chép tự động được — link đã được bôi chọn, hãy chép thủ công.' => 'Couldn\'t copy automatically — the link is selected, please copy it manually.',
 	'Số người là số nguyên từ 1 đến {n}.' => 'Guests must be a whole number from 1 to {n}.',   // QA7-06
+	'Gửi lời chúc' => 'Send wish',
 );

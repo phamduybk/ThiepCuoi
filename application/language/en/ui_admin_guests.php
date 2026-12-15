@@ -333,4 +333,6 @@ return array(
 	'Kiểu album trên thiệp' => 'Album style on the card',
 	'Khối 10 ảnh lớn nhỏ' => '10-photo big & small blocks',
 	'Kiểu album không hợp lệ.' => 'Invalid album style.',
+	'Câu khi bấm Sẽ tham dự' => 'Text after “Will attend”',
+	'Câu khi bấm Không thể đến' => 'Text after “Can’t make it”',
 );

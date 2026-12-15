@@ -405,4 +405,10 @@ return array(
 	'To nhỏ xen kẽ' => 'Grandes et petites',
 	'Ảnh dán Polaroid' => 'Polaroïd',
 	'Cuộn ngang' => 'Défilement horizontal',
+	'Gửi lời chúc cho cô dâu chú rể' => 'Envoyer un vœu aux mariés',
+	'Khách sẽ trả lời tại đây. Bấm thử 2 nút để xem và sửa câu khách thấy (không gửi gì). Chủ nhà ghi nhận thay ở trang Khách mời.' => 'Les invités répondent ici. Touchez les 2 boutons pour voir et modifier le texte affiché (rien n’est envoyé). L’hôte enregistre les réponses sur la page Invités.',
+	'Câu khi bấm Sẽ tham dự' => 'Texte après « Je serai présent »',
+	'Câu khi bấm Không thể đến' => 'Texte après « Je ne pourrai pas venir »',
+	'Câu này cho mọi khách xưng hô “{s}” (xóa hết = về câu tự động). Sửa cả bảng ở Khách mời → Xưng hô & lời mời mẫu.' => 'Ce texte s’applique à tous les invités appelés « {s} » (videz-le pour revenir au texte automatique). Modifiez le tableau dans Invités → Formules d’appel et modèles.',
+	'Câu chung cho khách không có xưng hô (xóa hết = về câu tự động).' => 'Texte commun pour les invités sans formule d’appel (videz-le pour revenir au texte automatique).',
 );
