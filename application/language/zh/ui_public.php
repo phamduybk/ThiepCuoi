@@ -406,6 +406,7 @@ return array(
 	'Khách sẽ trả lời tại đây. Bấm thử 2 nút để xem và sửa câu khách thấy (không gửi gì). Chủ nhà ghi nhận thay ở trang Khách mời.' => '宾客在此回复。点两个按钮可预览并修改宾客看到的文字（不会发送）。主人可在宾客页面代为登记。',
 	'Câu khi bấm Sẽ tham dự' => '点击“会出席”后的文字',
 	'Câu khi bấm Không thể đến' => '点击“无法出席”后的文字',
+	'Câu mời gửi lời chúc khi không đến' => '无法出席时邀请留下祝福的文字',
 	'Câu này cho mọi khách xưng hô “{s}” (xóa hết = về câu tự động). Sửa cả bảng ở Khách mời → Xưng hô & lời mời mẫu.' => '此文字适用于所有称呼为“{s}”的宾客（清空即恢复自动文字）。可在 宾客 → 称呼与邀请模板 中修改整个表格。',
 	'Câu chung cho khách không có xưng hô (xóa hết = về câu tự động).' => '没有称呼的宾客的通用文字（清空即恢复自动文字）。',
 );

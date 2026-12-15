@@ -325,6 +325,9 @@ return array(
 	'Đã lưu bản Nhà gái.' => 'Bride\'s side saved.',
 	'Đã tạo bản Nhà gái (chép từ Nhà trai) — sửa ngày giờ, địa điểm bên dưới rồi bấm Lưu.' => 'Bride\'s side created (copied from the groom\'s side) — edit the date and venue below, then Save.',
 	'Đã xóa bản Nhà gái — khách Nhà gái thấy lại thông tin chung (Nhà trai).' => 'Bride\'s side deleted — bride\'s guests see the shared (groom\'s side) info again.',
+	'Kiểu lời cảm ơn cuối thiệp' => 'Thank-you note style',
+	'Dòng chữ' => 'Plain text',
+	'Như chân trang cưới (nền màu, chữ lồng tên, ngày cưới, nhạc nền)' => 'Like the website footer (colour background, monogram, date, music)',
 	'Hiện lời cảm ơn cuối thiệp' => 'Show a thank-you note at the end of the card',
 	'Lời cảm ơn chung' => 'Shared thank-you note',
 	'trống = tự động theo xưng hô; dùng {xung_ho} và {chung_toi} để tự đổi theo từng khách' => 'empty = automatic by form of address; use {xung_ho} and {chung_toi} to adapt to each guest',
@@ -335,4 +338,5 @@ return array(
 	'Kiểu album không hợp lệ.' => 'Invalid album style.',
 	'Câu khi bấm Sẽ tham dự' => 'Text after “Will attend”',
 	'Câu khi bấm Không thể đến' => 'Text after “Can’t make it”',
+	'Câu mời gửi lời chúc khi không đến' => 'Text inviting a wish when they can’t come',
 );

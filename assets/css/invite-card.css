@@ -451,4 +451,22 @@ html:is([lang="th"], [lang="lo"], [lang="zh"]) .ic :is(.ic-names, .ic-names *, .
 .ic[data-preview="1"] .ic-env-to, .ic[data-preview="1"] .ic-env-to [data-ic-k] { pointer-events: auto; cursor: pointer; }
 
 /* 11/12/2026: lời cảm ơn cuối thiệp (settings.card_thanks). */
+/* .ic-card p { margin: 0 } thắng nếu chỉ viết .ic-thanks -> chữ dính sát album (khách báo 15/12/2026). */
+.ic-card .ic-thanks { margin: 30px auto 6px; }
+/* 15/12/2026: chân trang cưới ở cuối thiệp (settings.card_thanks_style = foot) — khối .wd-foot của giao diện nối liền dưới thiệp. */
+.ic--foot .ic-card { margin-bottom: 0; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.ic:not(.is-open) .ic-foot { display: none !important; }
+html[data-theme] body.wd .ic .ic-foot { flex: none; box-sizing: border-box; position: relative; width: min(var(--ic-foot-w, 470px), 100%); max-width: none; margin: 0 0 auto; padding: var(--ic-foot-t, 48px) 24px var(--ic-foot-b, 40px);
+  border-radius: 0 0 4px 4px; overflow: hidden; text-align: center; isolation: isolate; }
+html[data-theme] body.wd .ic .ic-foot > :is(p, .wd-mono) { position: relative; z-index: 1; }
+/* Bề ngang theo từng mẫu thiệp; giao diện có hình trang trí trên / dưới chân trang thì chừa chỗ để không đè chữ. */
+.ic--gatefold { --ic-foot-w: 480px; } .ic--wax { --ic-foot-w: 500px; } .ic--lasercut { --ic-foot-w: 490px; }
+@media (min-width: 900px) { .ic--book { --ic-foot-w: 980px; } .ic--songhy-tri { --ic-foot-w: 1020px; } }
+:is([data-theme="hoian"], [data-theme="maidao"], [data-theme="hoasua"]) .ic { --ic-foot-t: 104px; }
+[data-theme="hoasua"] .ic { --ic-foot-b: 84px; } [data-theme="hue"] .ic { --ic-foot-b: 132px; }
+:is([data-theme="cungdinh"], [data-theme="lucbao"]) .ic { --ic-foot-t: 96px; } [data-theme="hongnhung"] .ic { --ic-foot-b: 150px; }
+html[data-theme="provence"] body.wd .ic .ic-foot.wd-foot { background: var(--page); }
+.ic-foot .reveal { opacity: 1 !important; transform: none !important; }
+.ic-foot--own { background: var(--paper); color: var(--ink); border-top: 1px solid var(--ic-line); }
+.ic-foot--own .ic-foot-note { font: italic 400 1.15rem/1.55 var(--f-body); }
 .ic-thanks { margin: 26px auto 0; max-width: 30em; text-align: center; font: var(--name-style, italic) 400 1.15rem/1.55 var(--f-name, Georgia, serif); color: var(--accent-ink, var(--accent)); }

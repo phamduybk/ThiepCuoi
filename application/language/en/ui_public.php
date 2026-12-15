@@ -377,6 +377,7 @@ return array(
 	'Khách sẽ trả lời tại đây. Bấm thử 2 nút để xem và sửa câu khách thấy (không gửi gì). Chủ nhà ghi nhận thay ở trang Khách mời.' => 'Guests reply here. Tap the 2 buttons to preview and edit what guests see (nothing is sent). As the host, record replies on the Guests page.',
 	'Câu khi bấm Sẽ tham dự' => 'Text after “Will attend”',
 	'Câu khi bấm Không thể đến' => 'Text after “Can’t make it”',
+	'Câu mời gửi lời chúc khi không đến' => 'Text inviting a wish when they can’t come',
 	'Câu này cho mọi khách xưng hô “{s}” (xóa hết = về câu tự động). Sửa cả bảng ở Khách mời → Xưng hô & lời mời mẫu.' => 'This text applies to every guest addressed as “{s}” (clear it to go back to the automatic text). Edit the whole table at Guests → Forms of address & invitation templates.',
 	'Câu chung cho khách không có xưng hô (xóa hết = về câu tự động).' => 'Shared text for guests without a form of address (clear it to go back to the automatic text).',
 );
