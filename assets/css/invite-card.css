@@ -193,8 +193,10 @@ html.ic-lock, html.ic-lock body { overflow: hidden; }
 .ic-msg input[type="tel"] { margin: 0; min-height: 44px; padding: 8px 12px; border-radius: 10px; background: color-mix(in srgb, var(--ic-paper) 96%, var(--ink)); color: var(--ink); border: 1px solid var(--ic-line); font: 1rem/1.4 var(--f-ui, system-ui, sans-serif); }
 .ic-msg textarea { margin: 0; background: color-mix(in srgb, var(--ic-paper) 96%, var(--ink)); color: var(--ink); border: 1px solid var(--ic-line); font: 1rem/1.5 var(--f-body, Georgia, serif); }
 .ic-err { color: #b3261e; font-size: .9375rem; font-weight: 600; text-align: center; }
+.ic-card .ic-ask .ic-err { margin-top: 12px; }
 .ic-done { display: grid; gap: 4px; justify-items: center; }
 .ic-done-title { font: var(--name-style, normal) 400 1.7rem/1.2 var(--f-name, Georgia, serif); color: var(--accent-ink, var(--accent)); }
+.ic-done-title[hidden], .ic-done-sub[hidden] { display: none; }
 .ic-done-sub { color: var(--muted); font-size: .95rem; }
 .ic-done.ic-pop { animation: ic-rise .5s var(--ic-ease) both; }
 

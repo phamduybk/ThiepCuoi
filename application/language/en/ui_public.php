@@ -380,4 +380,8 @@ return array(
 	'Câu mời gửi lời chúc khi không đến' => 'Text inviting a wish when they can’t come',
 	'Câu này cho mọi khách xưng hô “{s}” (xóa hết = về câu tự động). Sửa cả bảng ở Khách mời → Xưng hô & lời mời mẫu.' => 'This text applies to every guest addressed as “{s}” (clear it to go back to the automatic text). Edit the whole table at Guests → Forms of address & invitation templates.',
 	'Câu chung cho khách không có xưng hô (xóa hết = về câu tự động).' => 'Shared text for guests without a form of address (clear it to go back to the automatic text).',
+	'Tiêu đề sau khi báo Sẽ tham dự' => 'Heading after they accept',
+	'Dòng cảm ơn khách sẽ đến' => 'Thank-you line for guests who are coming',
+	'Tiêu đề sau khi báo Không thể đến' => 'Heading after they decline',
+	'{so_nguoi} = số người khách báo, xóa đi thì không hiện số.' => '{so_nguoi} = number of guests they reported; delete it to hide the number.',
 );

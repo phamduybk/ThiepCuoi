@@ -339,4 +339,9 @@ return array(
 	'Câu khi bấm Sẽ tham dự' => 'Text after “Will attend”',
 	'Câu khi bấm Không thể đến' => 'Text after “Can’t make it”',
 	'Câu mời gửi lời chúc khi không đến' => 'Text inviting a wish when they can’t come',
+	'Tiêu đề sau khi báo Sẽ tham dự' => 'Heading after they accept',
+	'Dòng cảm ơn khách sẽ đến' => 'Thank-you line for guests who are coming',
+	'Tiêu đề sau khi báo Không thể đến' => 'Heading after they decline',
+	'Chữ trên các nút của thiệp (trống = như chữ mờ)' => 'Text on the card’s buttons (blank = the greyed text)',
+	'Nút “{s}”' => '“{s}” button',
 );

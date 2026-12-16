@@ -412,4 +412,8 @@ return array(
 	'Câu mời gửi lời chúc khi không đến' => 'Texte invitant à laisser un vœu en cas d’absence',
 	'Câu này cho mọi khách xưng hô “{s}” (xóa hết = về câu tự động). Sửa cả bảng ở Khách mời → Xưng hô & lời mời mẫu.' => 'Ce texte s’applique à tous les invités appelés « {s} » (videz-le pour revenir au texte automatique). Modifiez le tableau dans Invités → Formules d’appel et modèles.',
 	'Câu chung cho khách không có xưng hô (xóa hết = về câu tự động).' => 'Texte commun pour les invités sans formule d’appel (videz-le pour revenir au texte automatique).',
+	'Tiêu đề sau khi báo Sẽ tham dự' => 'Titre après une réponse positive',
+	'Dòng cảm ơn khách sẽ đến' => 'Remerciement aux invités présents',
+	'Tiêu đề sau khi báo Không thể đến' => 'Titre après une réponse négative',
+	'{so_nguoi} = số người khách báo, xóa đi thì không hiện số.' => '{so_nguoi} = nombre de personnes annoncé ; supprimez-le pour le masquer.',
 );

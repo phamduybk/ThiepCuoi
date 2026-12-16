@@ -409,4 +409,8 @@ return array(
 	'Câu mời gửi lời chúc khi không đến' => '无法出席时邀请留下祝福的文字',
 	'Câu này cho mọi khách xưng hô “{s}” (xóa hết = về câu tự động). Sửa cả bảng ở Khách mời → Xưng hô & lời mời mẫu.' => '此文字适用于所有称呼为“{s}”的宾客（清空即恢复自动文字）。可在 宾客 → 称呼与邀请模板 中修改整个表格。',
 	'Câu chung cho khách không có xưng hô (xóa hết = về câu tự động).' => '没有称呼的宾客的通用文字（清空即恢复自动文字）。',
+	'Tiêu đề sau khi báo Sẽ tham dự' => '接受邀请后的标题',
+	'Dòng cảm ơn khách sẽ đến' => '致出席宾客的感谢语',
+	'Tiêu đề sau khi báo Không thể đến' => '婉拒邀请后的标题',
+	'{so_nguoi} = số người khách báo, xóa đi thì không hiện số.' => '{so_nguoi} = 宾客填写的人数，删除则不显示人数。',
 );
