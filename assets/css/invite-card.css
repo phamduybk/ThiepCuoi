@@ -471,4 +471,6 @@ html[data-theme="provence"] body.wd .ic .ic-foot.wd-foot { background: var(--pag
 .ic-foot .reveal { opacity: 1 !important; transform: none !important; }
 .ic-foot--own { background: var(--paper); color: var(--ink); border-top: 1px solid var(--ic-line); }
 .ic-foot--own .ic-foot-note { font: italic 400 1.15rem/1.55 var(--f-body); }
+/* Lời cảm ơn cuối thiệp được xuống dòng (17/12/2026). */
+.ic-thanks, .ic-foot-note { white-space: pre-line; }
 .ic-thanks { margin: 26px auto 0; max-width: 30em; text-align: center; font: var(--name-style, italic) 400 1.15rem/1.55 var(--f-name, Georgia, serif); color: var(--accent-ink, var(--accent)); }

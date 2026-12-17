@@ -416,4 +416,5 @@ return array(
 	'Dòng cảm ơn khách sẽ đến' => 'Remerciement aux invités présents',
 	'Tiêu đề sau khi báo Không thể đến' => 'Titre après une réponse négative',
 	'{so_nguoi} = số người khách báo, xóa đi thì không hiện số.' => '{so_nguoi} = nombre de personnes annoncé ; supprimez-le pour le masquer.',
+	'Nhấn Enter để xuống dòng.' => 'Appuyez sur Entrée pour aller à la ligne.',
 );

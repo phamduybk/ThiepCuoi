@@ -413,4 +413,5 @@ return array(
 	'Dòng cảm ơn khách sẽ đến' => 'ข้อความขอบคุณแขกที่จะมา',
 	'Tiêu đề sau khi báo Không thể đến' => 'หัวข้อหลังตอบว่าไปไม่ได้',
 	'{so_nguoi} = số người khách báo, xóa đi thì không hiện số.' => '{so_nguoi} = จำนวนคนที่แขกแจ้ง ลบออกจะไม่แสดงจำนวน',
+	'Nhấn Enter để xuống dòng.' => 'กด Enter เพื่อขึ้นบรรทัดใหม่',
 );

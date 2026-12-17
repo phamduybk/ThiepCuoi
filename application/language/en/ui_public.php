@@ -384,4 +384,5 @@ return array(
 	'Dòng cảm ơn khách sẽ đến' => 'Thank-you line for guests who are coming',
 	'Tiêu đề sau khi báo Không thể đến' => 'Heading after they decline',
 	'{so_nguoi} = số người khách báo, xóa đi thì không hiện số.' => '{so_nguoi} = number of guests they reported; delete it to hide the number.',
+	'Nhấn Enter để xuống dòng.' => 'Press Enter for a new line.',
 );

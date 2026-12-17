@@ -413,4 +413,5 @@ return array(
 	'Dòng cảm ơn khách sẽ đến' => 'ຂໍ້ຄວາມຂອບໃຈແຂກທີ່ຈະມາ',
 	'Tiêu đề sau khi báo Không thể đến' => 'ຫົວຂໍ້ຫຼັງຕອບວ່າໄປບໍ່ໄດ້',
 	'{so_nguoi} = số người khách báo, xóa đi thì không hiện số.' => '{so_nguoi} = ຈຳນວນຄົນທີ່ແຂກແຈ້ງ, ລຶບອອກຈະບໍ່ສະແດງຈຳນວນ.',
+	'Nhấn Enter để xuống dòng.' => 'ກົດ Enter ເພື່ອຂຶ້ນແຖວໃໝ່.',
 );

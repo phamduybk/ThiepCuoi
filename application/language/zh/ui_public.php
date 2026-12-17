@@ -413,4 +413,5 @@ return array(
 	'Dòng cảm ơn khách sẽ đến' => '致出席宾客的感谢语',
 	'Tiêu đề sau khi báo Không thể đến' => '婉拒邀请后的标题',
 	'{so_nguoi} = số người khách báo, xóa đi thì không hiện số.' => '{so_nguoi} = 宾客填写的人数，删除则不显示人数。',
+	'Nhấn Enter để xuống dòng.' => '按 Enter 键换行。',
 );

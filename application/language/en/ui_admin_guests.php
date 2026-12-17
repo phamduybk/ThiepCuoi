@@ -344,4 +344,5 @@ return array(
 	'Tiêu đề sau khi báo Không thể đến' => 'Heading after they decline',
 	'Chữ trên các nút của thiệp (trống = như chữ mờ)' => 'Text on the card’s buttons (blank = the greyed text)',
 	'Nút “{s}”' => '“{s}” button',
+	'Nhấn Enter để xuống dòng.' => 'Press Enter for a new line.',
 );
